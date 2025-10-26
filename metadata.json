@@ -1,0 +1,8 @@
+{
+  "name": "NOTEPICK.com",
+  "description": "A powerful note-taking application enhanced with multiple Gemini AI features, including real-time voice conversations, fast chatbots for quick answers, and grounded search capabilities for accurate, up-to-date information from the web and maps.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
